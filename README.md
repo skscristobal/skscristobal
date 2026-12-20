@@ -49,7 +49,7 @@ Cursos relevantes: Taller de Integración Tecnológica, Lenguajes de Programaci�
 
 ## Formación complementaria
 
-**Programa de inducción Academia Pucobre** (diciembre 2026), 14 cursos certificados para la práctica profesional en Pucobre:
+**Programa de inducción Academia Pucobre** (diciembre 2026), 14 cursos certificados para la práctica profesional en Pucobre. Los certificados están en [certificados/academia-pucobre](certificados/academia-pucobre/).
 
 | Área | Cursos |
 |---|---|
