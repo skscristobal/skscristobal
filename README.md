@@ -46,3 +46,13 @@ Este repositorio reúne los proyectos que he desarrollado durante la carrera.
 **Ingeniería Civil Informática**, Universidad de Valparaíso (marzo 2023 – presente)
 
 Cursos relevantes: Taller de Integración Tecnológica, Lenguajes de Programación, Prueba de Sistemas, Bases de Datos I–III, Redes de Computadores I y II, Programación Web, Sistemas Operativos, Arquitectura de Computadores, Metodologías de Análisis y de Diseño, Fundamentos de Ingeniería de Software, Sistemas de Información, Interacción Persona-Computador.
+
+## Formación complementaria
+
+**Programa de inducción Academia Pucobre** (diciembre 2026), 14 cursos certificados para la práctica profesional en Pucobre:
+
+| Área | Cursos |
+|---|---|
+| Excelencia operacional (MEXO) | Conocimientos Básicos MEXO, 5S, LUP (Lección de un Punto), Pequeña Mejora, Tablero de Gestión, Matriz de Habilidades |
+| Seguridad y operación en faena | Orientación en Prevención de Riesgos Laborales, Taller Uso de Extintores, Procedimientos de Cierres Operacionales, Geomecánica Básica, Seminario de Neumáticos OTR |
+| Personas y cumplimiento | Gestión de la Inclusión y Diversidad, Protocolo de Prevención del Acoso Sexual, Laboral y Violencia en el Trabajo, Sistema de Gestión de Integridad y Modelo de Prevención de Delitos |
